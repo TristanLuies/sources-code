@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "151595259247",
+    "project_id": "personalapp-7cbd1",
+    "storage_bucket": "personalapp-7cbd1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:151595259247:android:c8b7099a5c1473a71d049a",
+        "android_client_info": {
+          "package_name": "com.company"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAe6dpTh-bptdPCZCyOxOVQ3MxPENbgT2A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

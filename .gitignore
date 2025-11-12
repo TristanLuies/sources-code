@@ -1,0 +1,28 @@
+# Flutter
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.dart_tool/
+
+# Build artifacts
+build/
+
+# IDE-specific
+.idea/
+.vscode/
+*.iml
+
+# Android
+/android/key.properties
+/android/local.properties
+*.apk
+
+# iOS
+/ios/Pods/
+/ios/Flutter/App.xcconfig
+/ios/Flutter/Generated.xcconfig
+/ios/Runner/GoogleService-Info.plist
+
+# Logs
+*.log
